@@ -248,48 +248,6 @@ BusReservationSystem/
 
 ---
 
-## ⚙️ Installation and Setup
-
-### Prerequisites
-
-- Java Development Kit (JDK).
-- IntelliJ IDEA or another Java IDE.
-- MySQL Server.
-- MySQL Connector/J.
-
-### Steps to Run
-
-**1. Clone the repository**
-
-```bash
-git clone https://github.com/Nimesh-Shrestha/BusReservationSystem.git
-```
-
-**2. Open the project**
-
-Open the cloned project in IntelliJ IDEA.
-
-**3. Configure MySQL**
-
-Create the required MySQL database and tables.
-
-Configure the database connection in `DBConnection.java`.
-
-Set the appropriate database URL, username, and password.
-
-**4. Add MySQL Connector/J**
-
-Add the MySQL JDBC driver to the project dependencies.
-
-**5. Run the application**
-
-Execute:
-
-```text
-ProjectIV.LoginUI
-```
-
----
 
 ## 🔐 Security and Data Integrity
 
