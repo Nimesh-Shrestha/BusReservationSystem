@@ -240,9 +240,8 @@ BusReservationSystem/
 │       └── Trip.java
 │
 ├── database/
-│   └── (Database setup script)
+│   └── busreservation_v2.sql
 │   
-│
 └── README.md
 ```
 
