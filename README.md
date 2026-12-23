@@ -283,5 +283,3 @@ GitHub: [Nimesh-Shrestha](https://github.com/Nimesh-Shrestha)
 ## 📄 Project Status
 Completed academic project.
 
-Completed academic project. 
-
